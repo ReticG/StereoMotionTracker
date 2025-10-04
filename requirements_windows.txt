@@ -1,0 +1,24 @@
+# StereoMotion Tracker - Python依赖包
+# Windows环境使用
+
+# 图像处理
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+Pillow==10.1.0
+
+# 数值计算
+numpy==1.24.3
+
+# YOLO目标检测
+ultralytics==8.0.200
+torch==2.1.0
+torchvision==0.16.0
+
+# GUI界面
+# tkinter是Python标准库，无需安装
+
+# Web界面（可选）
+Flask==3.0.0
+
+# 打包工具（仅开发时需要）
+pyinstaller==6.1.0

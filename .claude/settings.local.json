@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pkill:*)",
+      "Bash(chmod:*)",
+      "Bash(timeout:*)",
+      "Bash(/bashes)",
+      "Bash(pip install:*)",
+      "Bash(xargs rm:*)",
+      "Bash(python3:*)",
+      "Bash(source:*)",
+      "Bash(ip addr:*)",
+      "Bash(awk:*)",
+      "Bash(./start_windows_build.sh:*)",
+      "Bash(cmd.exe /c \"where python\")",
+      "Bash(cmd.exe:*)",
+      "Bash(venv_windows/Scripts/pyinstaller.exe --clean --noconfirm windows_app.spec)",
+      "Bash(tee:*)",
+      "Bash(powershell.exe:*)",
+      "WebFetch(domain:zhuanlan.zhihu.com)",
+      "Bash(test:*)",
+      "Bash(py:*)",
+      "Bash(dir:*)",
+      "Bash(findstr:*)",
+      "Bash(echo:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

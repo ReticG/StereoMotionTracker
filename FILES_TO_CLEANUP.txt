@@ -1,0 +1,86 @@
+═══════════════════════════════════════════════════════════════
+  文件清理分析 - v2.4.2
+═══════════════════════════════════════════════════════════════
+
+【核心保留文件】- 必须保留
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+主程序：
+✓ windows_app_calibrated.py     - 主程序（v2.4.2）
+✓ windows_app_optimized.py      - 未校准版本（备用）
+
+校准工具：
+✓ calibrate_stereo_simple.py    - 命令行校准工具（推荐）
+✓ stereo_calibration_tool.py    - GUI校准工具（备用）
+
+诊断工具：
+✓ diagnose_calibration.py       - 校准质量诊断（重要）
+✓ test_current_calibration.py   - 测试校准效果（重要）
+
+实用工具：
+✓ scan_cameras.py               - IP扫描工具（已集成但保留独立版）
+✓ check_dependencies.py         - 依赖检查
+
+启动脚本：
+✓ run_calibrated_app.bat        - 启动主程序
+✓ run_calibration_simple.bat    - 启动校准工具
+✓ BUILD_OPTIMIZED.bat           - 构建exe
+
+配置文件：
+✓ requirements_windows.txt      - 依赖列表
+
+核心文档：
+✓ spec.md                       - 技术规格（最新）
+✓ memory.md                     - 项目记忆（最新）
+✓ README_v2.4.2.txt            - 使用说明（最新）
+✓ UPDATE_2025-10-04.txt        - 更新报告（最新）
+✓ CALIBRATION_PLAN_15_REVISED.txt - 采集计划（推荐）
+
+
+【可以删除的文件】- 过时/重复/不需要
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+校准相关（过时）：
+❌ calibrate_focal_length.py    - 旧版焦距校准工具（已集成）
+❌ calibrate_quick.py            - 快速校准（已被simple替代）
+❌ evaluate_calibration.py       - 旧版评估工具（已被diagnose替代）
+❌ evaluate_calibration_simple.py - 简化版评估（已被diagnose替代）
+❌ stereo_alignment_checker.py   - 对齐检查（已集成到校准工具）
+❌ generate_chessboard.py        - 棋盘格生成（一次性工具）
+
+启动脚本（过时）：
+❌ run_calibration.bat           - 旧版启动脚本（GUI版本）
+❌ run_calibration_fixed.bat     - 修复版（已被simple替代）
+❌ run_calibration_quick.bat     - 快速版（已被simple替代）
+❌ scan_and_update_ips.bat       - IP扫描脚本（已集成到主程序）
+
+文档（过时/重复）：
+❌ CALIBRATION_CHECKLIST.txt     - 检查清单（已被REVISED替代）
+❌ CALIBRATION_GUIDE.txt         - 校准指南（已被REVISED替代）
+❌ CALIBRATION_PLAN_15.txt       - 旧版15对计划（已被REVISED替代）
+❌ START_HERE.txt                - 开始指南（已被README_v2.4.2替代）
+❌ STEP_BY_STEP_CALIBRATION.txt  - 分步指南（已被README_v2.4.2替代）
+❌ README.md                     - 旧版README（已被README_v2.4.2替代）
+❌ README_CALIBRATION.md         - 校准README（已被README_v2.4.2替代）
+❌ 开始校准.txt                  - 中文版（重复）
+❌ CLEANUP_PROJECT.bat           - 清理脚本（一次性）
+❌ CLEANUP_REPORT.txt            - 清理报告（历史记录）
+❌ DOCS_UPDATE_REPORT.txt        - 文档更新（历史记录）
+
+
+【清理总结】
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+保留：22个文件
+删除：20个文件
+
+删除后项目更清晰：
+✓ 主程序 2个
+✓ 校准工具 2个
+✓ 诊断工具 2个
+✓ 实用工具 2个
+✓ 启动脚本 3个
+✓ 配置文件 1个
+✓ 核心文档 5个
+✓ 源代码目录 src/
+✓ 校准数据 stereo_calibration.pkl
